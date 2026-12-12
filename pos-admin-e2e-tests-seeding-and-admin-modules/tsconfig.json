@@ -1,0 +1,27 @@
+{
+  // The project is JavaScript. This file exists only so `npm run typecheck`
+  // can check the JSDoc annotations in the stock-take suite — no TypeScript
+  // sources, no build step, no emit. Editors read it for the same hints.
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "Node16",
+    "moduleResolution": "node16",
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "strict": false,
+    "noImplicitAny": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": [
+    "src/**/*.js",
+    "tests/stock-take/**/*.js",
+    "playwright.stocktake.config.js"
+  ],
+  "exclude": ["node_modules", "test-results", "playwright-report", "reports"]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "first",
+  "version": "1.0.0",
+  "description": "Playwright end-to-end tests for the Artisans POS admin panel",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:admin": "playwright test tests/admin",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://posqa.artisanscloud.com.my"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.0",
+    "dotenv": "^17.4.2"
+  }
+}

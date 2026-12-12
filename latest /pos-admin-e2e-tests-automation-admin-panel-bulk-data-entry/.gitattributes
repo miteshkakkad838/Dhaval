@@ -1,0 +1,3 @@
+# Normalize line endings: store as LF in the repo, check out native on each OS.
+# Keeps Windows dev + Linux CI consistent and avoids spurious diffs.
+* text=auto
